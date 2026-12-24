@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "number9": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.number9.online/",
+        "--header",
+        "Authorization: Bearer sk_live_YOUR_KEY"
+      ]
+    }
+  }
+}
