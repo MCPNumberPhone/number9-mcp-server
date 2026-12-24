@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "number9": {
+      "url": "https://mcp.number9.online/",
+      "headers": {
+        "Authorization": "Bearer sk_live_YOUR_KEY"
+      }
+    }
+  }
+}
